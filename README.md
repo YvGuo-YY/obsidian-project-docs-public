@@ -83,6 +83,12 @@
 - `skill/obsidian-project-docs/references/project-template-structure.md`
 - `template-pack/00 - 安装与接入说明.md`
 
+## 仓库内的常用文件
+
+- `CHANGELOG.md`：记录公开版本变化
+- `CONTRIBUTING.md`：贡献和维护约定
+- `LICENSE`：当前使用 `MIT`
+
 ## 发布建议
 
 - 只有确认模板内容里没有私人链接、敏感示例、密钥或内部信息时，才公开发布
