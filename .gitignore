@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+.obsidian/workspace*.json
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/workspace.json

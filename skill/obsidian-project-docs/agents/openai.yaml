@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian 项目文档"
+  short_description: "初始化、维护并分享结构化 Obsidian 项目文档流程"
+  default_prompt: "Use $obsidian-project-docs to initialize or sync structured project documentation in an Obsidian vault."
