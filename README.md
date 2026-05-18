@@ -87,6 +87,7 @@
 
 - `CHANGELOG.md`：记录公开版本变化
 - `CONTRIBUTING.md`：贡献和维护约定
+- `release-notes/`：存放版本发布说明
 - `LICENSE`：当前使用 `MIT`
 
 ## 发布建议
